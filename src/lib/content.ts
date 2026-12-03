@@ -55,7 +55,6 @@ export const TEAM = {
     { name: 'Additional AI / ML developer', note: 'Computational-development role currently under discussion; appointment not yet announced.' },
   ],
   advisory: [
-    { name: 'Sandeep M. Eswarappa', note: 'Scientific-advisor onboarding and paperwork underway.' },
     { name: 'Additional scientific advisors', note: 'Approached; names will be announced only after formal confirmation.' },
     { name: 'LNJP Hospital — Genetics Department', note: 'Clinical-advisory discussions initiated; individual clinicians will be named after formal confirmation.' },
   ],
